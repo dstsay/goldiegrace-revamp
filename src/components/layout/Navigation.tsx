@@ -33,7 +33,7 @@ export function Navigation() {
       )}
     >
       <Container>
-        <div className="flex items-center justify-between h-28">
+        <div className="flex items-center justify-between h-20 md:h-28">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
@@ -41,7 +41,7 @@ export function Navigation() {
               alt="Goldie Grace"
               width={320}
               height={120}
-              className="h-24 w-auto"
+              className="h-16 md:h-24 w-auto"
               priority
             />
           </Link>
@@ -56,10 +56,10 @@ export function Navigation() {
                   'font-sans text-sm uppercase tracking-widest relative',
                   'after:absolute after:bottom-0 after:left-0 after:right-0',
                   'after:h-px after:bg-gold',
-                  'after:scale-x-0 hover:after:scale-x-100',
+                  'after:scale-x-0 [@media(hover:hover)]:hover:after:scale-x-100',
                   'after:transition-transform after:origin-left',
                   'transition-colors duration-300',
-                  'text-charcoal hover:text-gold',
+                  'text-charcoal [@media(hover:hover)]:hover:text-gold',
                   pathname === item.href && 'after:scale-x-100'
                 )}
               >
@@ -70,20 +70,17 @@ export function Navigation() {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button
-              href="/contact"
-              variant="primary"
-              size="sm"
-            >
+            <Button href="/contact" variant="primary" size="sm">
               Book Now
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2"
+            className="md:hidden min-w-[44px] min-h-[44px] flex items-center justify-center"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
           >
             <div className="w-6 h-5 flex flex-col justify-between">
               <span
@@ -119,24 +116,26 @@ export function Navigation() {
         )}
       >
         <Container>
-          <div className="py-4 space-y-4">
+          <div className="py-4 space-y-1">
             {mainNavItems.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  'block font-sans text-sm uppercase tracking-widest py-2',
-                  'text-charcoal hover:text-gold transition-colors',
-                  pathname === item.href && 'text-gold'
+                  'block font-sans text-sm uppercase tracking-widest py-3',
+                  'text-charcoal transition-colors',
+                  pathname === item.href ? 'text-gold' : 'active:text-gold'
                 )}
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {item.label}
               </Link>
             ))}
-            <Button href="/contact" variant="primary" size="md" className="w-full mt-4">
-              Book Now
-            </Button>
+            <div className="pt-3">
+              <Button href="/contact" variant="primary" size="md" className="w-full">
+                Book Now
+              </Button>
+            </div>
           </div>
         </Container>
       </div>

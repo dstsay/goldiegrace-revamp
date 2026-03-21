@@ -23,13 +23,13 @@ export function Card({
 
   const paddings = {
     none: '',
-    sm: 'p-4',
-    md: 'p-6',
-    lg: 'p-8',
+    sm: 'p-3 sm:p-4',
+    md: 'p-4 sm:p-6',
+    lg: 'p-6 sm:p-8',
   }
 
   const hoverStyles = hover
-    ? 'hover:shadow-luxury-hover hover:border-gold/30 transition-all duration-300'
+    ? 'transition-all duration-300 [@media(hover:hover)]:hover:shadow-luxury-hover [@media(hover:hover)]:hover:border-gold/30'
     : ''
 
   return (
