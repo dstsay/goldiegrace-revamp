@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Playfair_Display, Montserrat, Cormorant_Garamond } from 'next/font/google'
 import { Navigation } from '@/components/layout/Navigation'
 import { Footer } from '@/components/layout/Footer'
@@ -25,10 +25,38 @@ const cormorant = Cormorant_Garamond({
   weight: ['300', '400', '500'],
 })
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#FBF5EB',
+}
+
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://goldiegrace.com'
+  ),
   title: 'GoldieGrace | Refined Beauty for the Modern Woman',
-  description: 'Elevate your beauty routine with personalized, one-on-one video consultations with professional makeup artists. Private makeup lessons from the comfort of your own vanity.',
-  keywords: ['makeup consultation', 'beauty lessons', 'private makeup artist', 'virtual beauty', 'makeup tutorial'],
+  description:
+    'Elevate your beauty routine with personalized, one-on-one video consultations with professional makeup artists. Private makeup lessons from the comfort of your own vanity.',
+  keywords: [
+    'makeup consultation',
+    'beauty lessons',
+    'private makeup artist',
+    'virtual beauty',
+    'makeup tutorial',
+  ],
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    siteName: 'GoldieGrace',
+    title: 'GoldieGrace | Refined Beauty for the Modern Woman',
+    description:
+      'Elevate your beauty routine with personalized, one-on-one video consultations with professional makeup artists.',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   icons: {
     icon: '/favicon.svg',
   },
@@ -40,7 +68,10 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${playfair.variable} ${montserrat.variable} ${cormorant.variable}`}>
+    <html
+      lang="en"
+      className={`${playfair.variable} ${montserrat.variable} ${cormorant.variable}`}
+    >
       <body className="min-h-screen flex flex-col">
         <Navigation />
         <main className="flex-1">{children}</main>

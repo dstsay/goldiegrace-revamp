@@ -3,23 +3,42 @@ import { Button, Container, Divider, Card } from '@/components/ui'
 import { testimonials } from '@/data/testimonials'
 
 export default function HomePage() {
+
+  const IMAGE_SIZES = {
+  CONTENT_PRIMARY: "(max-width: 1024px) 100vw, 50vw",
+  GALLERY_GRID: "(max-width: 768px) 50vw, 25vw",
+  HERO_FULL: "100vw",
+  AVATAR_SMALL: "48px"
+};
+
   return (
     <>
-      {/* Hero Section - Mood Board Inspired */}
+      {/* Hero Section */}
       <section className="relative min-h-screen bg-cream">
         <div className="grid lg:grid-cols-2 min-h-screen">
-          {/* Left Side - Content */}
-          <div className="flex flex-col justify-center px-8 md:px-16 lg:px-20 pt-40 pb-24 lg:pt-44 lg:pb-12 order-2 lg:order-1">
-            <h1 className="font-display text-display-xl md:text-display-2xl text-charcoal leading-tight animate-fade-up tracking-wide font-light">
+
+          {/* Left — Content */}
+          <div className="flex flex-col justify-center px-6 sm:px-8 md:px-12 lg:px-20 pt-28 pb-16 sm:pt-32 lg:pt-44 lg:pb-12 order-2 lg:order-1">
+            <h1 className="font-display text-display-xl md:text-display-2xl text-charcoal leading-tight animate-fade-up motion-reduce:animate-none tracking-wide font-light">
               <span className="uppercase tracking-[0.2em]">Refined Beauty</span>
               <br />
-              <span className="block mt-4 text-gold/80 text-[0.4em] uppercase tracking-[0.3em] font-normal">For the Modern Woman</span>
+              <span className="block mt-4 text-gold/80 text-[0.4em] uppercase tracking-[0.3em] font-normal">
+                For the Modern Woman
+              </span>
             </h1>
-            <p className="mt-10 text-body-lg text-charcoal/70 max-w-lg animate-fade-up leading-relaxed">
+
+            <p
+              className="mt-8 md:mt-10 text-body-lg text-charcoal/70 max-w-lg animate-fade-up motion-reduce:animate-none leading-relaxed"
+              style={{ animationDelay: '150ms' }}
+            >
               Experience personalized, one-on-one video consultations with professional makeup artists.
               Learn expert techniques from the comfort of your own vanity.
             </p>
-            <div className="mt-10 flex flex-wrap gap-5 animate-fade-up">
+
+            <div
+              className="mt-8 md:mt-10 flex flex-col sm:flex-row gap-4 sm:gap-5 animate-fade-up motion-reduce:animate-none"
+              style={{ animationDelay: '300ms' }}
+            >
               <Button href="/contact" variant="primary" size="lg">
                 Book a Session
               </Button>
@@ -29,19 +48,20 @@ export default function HomePage() {
             </div>
 
             {/* Tagline */}
-            <div className="mt-16 pt-8 border-t border-gold/20">
+            <div className="mt-12 md:mt-16 pt-8 border-t border-gold/20">
               <p className="font-sans text-sm uppercase tracking-[0.35em] text-charcoal/50">
                 Elevated. Elegant. Empowered.
               </p>
             </div>
           </div>
 
-          {/* Right Side - Hero Collage */}
-          <div className="relative order-1 lg:order-2 min-h-[60vh] lg:min-h-screen">
+          {/* Right — Hero Image */}
+          <div className="relative order-1 lg:order-2 min-h-[40vh] sm:min-h-[50vh] lg:min-h-screen">
             <Image
               src="/hero-collage.jpg"
-              alt="GoldieGrace - Luxury beauty and lifestyle"
+              alt="GoldieGrace — luxury beauty and lifestyle"
               fill
+              sizes={IMAGE_SIZES.CONTENT_PRIMARY}
               className="object-cover object-top"
               priority
             />
@@ -49,7 +69,10 @@ export default function HomePage() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce z-10">
+        <div
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce motion-reduce:animate-none z-10"
+          aria-hidden="true"
+        >
           <svg className="w-6 h-6 text-charcoal/30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
           </svg>
@@ -57,9 +80,9 @@ export default function HomePage() {
       </section>
 
       {/* Services Overview */}
-      <section className="py-20 bg-white">
+      <section className="py-16 md:py-20 bg-white">
         <Container>
-          <div className="text-center mb-12">
+          <div className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               How We Help
             </p>
@@ -68,11 +91,11 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {/* Service Card 1 */}
             <Card className="text-center">
               <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center bg-gold/10 rounded-full">
-                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
               </div>
@@ -87,7 +110,7 @@ export default function HomePage() {
             {/* Service Card 2 */}
             <Card className="text-center">
               <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center bg-gold/10 rounded-full">
-                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                 </svg>
               </div>
@@ -99,10 +122,10 @@ export default function HomePage() {
               </p>
             </Card>
 
-            {/* Service Card 3 */}
-            <Card className="text-center">
+            {/* Service Card 3 — centered when in 2-col layout */}
+            <Card className="text-center sm:col-span-2 lg:col-span-1">
               <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center bg-gold/10 rounded-full">
-                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
                 </svg>
               </div>
@@ -115,7 +138,7 @@ export default function HomePage() {
             </Card>
           </div>
 
-          <div className="text-center mt-12">
+          <div className="text-center mt-10 md:mt-12">
             <Button href="/services" variant="outline" size="lg">
               Explore Services
             </Button>
@@ -124,9 +147,9 @@ export default function HomePage() {
       </section>
 
       {/* Gallery Section */}
-      <section className="py-20 bg-cream">
+      <section className="py-16 md:py-20 bg-cream">
         <Container>
-          <div className="text-center mb-12">
+          <div className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Luxury Lifestyle
             </p>
@@ -136,13 +159,14 @@ export default function HomePage() {
           </div>
 
           {/* Masonry Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div className="space-y-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <div className="space-y-3 md:space-y-4">
               <div className="relative aspect-[3/4] rounded-luxury overflow-hidden group">
                 <Image
                   src="/gallery/elegant-woman.png"
                   alt="Elegant woman applying makeup"
                   fill
+                  sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -151,16 +175,18 @@ export default function HomePage() {
                   src="/gallery/gold-products.png"
                   alt="Gold makeup products on marble"
                   fill
+                 sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
             </div>
-            <div className="space-y-4 pt-8">
+            <div className="space-y-3 md:space-y-4 pt-6 md:pt-8">
               <div className="relative aspect-square rounded-luxury overflow-hidden group">
                 <Image
                   src="/gallery/coffee-accessories.png"
                   alt="Coffee and gold accessories"
                   fill
+                   sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -169,16 +195,18 @@ export default function HomePage() {
                   src="/gallery/roses-perfume.png"
                   alt="White roses with luxury perfume"
                   fill
+                   sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
             </div>
-            <div className="space-y-4">
+            <div className="space-y-3 md:space-y-4">
               <div className="relative aspect-[3/4] rounded-luxury overflow-hidden group">
                 <Image
                   src="/gallery/professional-woman.png"
                   alt="Professional woman in cream blazer"
                   fill
+                   sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -187,16 +215,18 @@ export default function HomePage() {
                   src="/gallery/makeup-application.png"
                   alt="Makeup application close-up"
                   fill
+                   sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
             </div>
-            <div className="space-y-4 pt-8">
+            <div className="space-y-3 md:space-y-4 pt-6 md:pt-8">
               <div className="relative aspect-square rounded-luxury overflow-hidden group">
                 <Image
                   src="/gallery/luxury-handbag.png"
                   alt="Luxury handbag with gold accents"
                   fill
+                  sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -205,6 +235,7 @@ export default function HomePage() {
                   src="/gallery/beauty-flatlay.png"
                   alt="Beauty flatlay with gold lipstick"
                   fill
+                  sizes={IMAGE_SIZES.GALLERY_GRID}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
@@ -214,9 +245,9 @@ export default function HomePage() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 bg-white">
+      <section className="py-16 md:py-20 bg-white">
         <Container size="narrow">
-          <div className="text-center mb-12">
+          <div className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Client Stories
             </p>
@@ -225,11 +256,11 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
             {testimonials.slice(0, 2).map((testimonial) => (
               <Card key={testimonial.id} className="relative" padding="lg">
                 {/* Quote Icon */}
-                <div className="absolute -top-4 left-8">
+                <div className="absolute -top-4 left-8" aria-hidden="true">
                   <span className="text-6xl font-serif text-gold/20">&ldquo;</span>
                 </div>
 
@@ -240,11 +271,12 @@ export default function HomePage() {
 
                 {/* Author */}
                 <div className="mt-6 flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full overflow-hidden relative">
+                  <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
                     <Image
                       src={testimonial.image}
                       alt={testimonial.name}
                       fill
+                      sizes={IMAGE_SIZES.AVATAR_SMALL}
                       className="object-cover"
                     />
                   </div>
@@ -255,7 +287,10 @@ export default function HomePage() {
                 </div>
 
                 {/* Gold Accent */}
-                <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-gold/0 via-gold to-gold/0" />
+                <div
+                  className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-gold/0 via-gold to-gold/0"
+                  aria-hidden="true"
+                />
               </Card>
             ))}
           </div>
@@ -263,10 +298,16 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-champagne via-cream to-champagne-light relative overflow-hidden">
+      <section className="py-16 md:py-20 bg-gradient-to-br from-champagne via-cream to-champagne-light relative overflow-hidden">
         {/* Decorative Elements */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full -translate-y-1/2 translate-x-1/2" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-gold/5 rounded-full translate-y-1/2 -translate-x-1/2" />
+        <div
+          className="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full -translate-y-1/2 translate-x-1/2"
+          aria-hidden="true"
+        />
+        <div
+          className="absolute bottom-0 left-0 w-96 h-96 bg-gold/5 rounded-full translate-y-1/2 -translate-x-1/2"
+          aria-hidden="true"
+        />
 
         <Container className="relative z-10">
           <div className="text-center max-w-2xl mx-auto">
