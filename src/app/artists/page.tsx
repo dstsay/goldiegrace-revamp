@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { Button, Container, Card } from '@/components/ui'
+import { Button, Container } from '@/components/ui'
 import { artists } from '@/data/artists'
 
 export const metadata = {
@@ -11,7 +11,7 @@ export default function ArtistsPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="pt-32 pb-16 bg-cream">
+      <section className="pt-24 sm:pt-32 pb-10 sm:pb-16 bg-cream">
         <Container>
           <div className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
@@ -29,7 +29,7 @@ export default function ArtistsPage() {
       </section>
 
       {/* Artist Grid */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-20 bg-white">
         <Container>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {artists.map((artist) => (
@@ -40,10 +40,10 @@ export default function ArtistsPage() {
                     src={artist.image}
                     alt={artist.name}
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover transition-transform duration-500 [@media(hover:hover)]:group-hover:scale-105"
                   />
                   {/* Gradient Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-400" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent opacity-60 transition-opacity duration-400 [@media(hover:hover)]:group-hover:opacity-80" />
                 </div>
 
                 {/* Content Overlay */}
@@ -54,10 +54,10 @@ export default function ArtistsPage() {
                   <h3 className="font-serif text-display-sm">
                     {artist.name}
                   </h3>
-                  <p className="text-body-sm text-white/80 mt-2 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-400">
+                  <p className="text-body-sm text-white/80 mt-2 transition-all duration-400 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:translate-y-4 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-hover:translate-y-0">
                     {artist.bio}
                   </p>
-                  <p className="text-caption text-gold/80 mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-400">
+                  <p className="text-caption text-gold/80 mt-3 transition-opacity duration-400 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:opacity-100">
                     {artist.instagram}
                   </p>
                 </div>
@@ -68,9 +68,9 @@ export default function ArtistsPage() {
       </section>
 
       {/* What Makes Our Artists Special */}
-      <section className="py-20 bg-cream">
+      <section className="py-12 sm:py-20 bg-cream">
         <Container>
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             {/* Content */}
             <div>
               <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
@@ -100,7 +100,7 @@ export default function ArtistsPage() {
                 ].map((item, index) => (
                   <div key={index} className="flex gap-4">
                     <div className="flex-shrink-0 w-8 h-8 bg-gold/10 rounded-full flex items-center justify-center">
-                      <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                     </div>
@@ -131,7 +131,7 @@ export default function ArtistsPage() {
       </section>
 
       {/* Join Our Team CTA */}
-      <section className="py-20 bg-charcoal relative overflow-hidden">
+      <section className="py-12 sm:py-20 bg-charcoal relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <Image
             src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=1920&h=600&fit=crop"
@@ -162,7 +162,7 @@ export default function ArtistsPage() {
       </section>
 
       {/* Book a Session CTA */}
-      <section className="py-20 bg-gradient-to-br from-champagne via-cream to-champagne-light">
+      <section className="py-12 sm:py-20 bg-gradient-to-br from-champagne via-cream to-champagne-light">
         <Container>
           <div className="text-center max-w-2xl mx-auto">
             <h2 className="font-serif text-display-lg text-charcoal">
