@@ -10,7 +10,7 @@ export default function ContactPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="pt-32 pb-16 bg-cream">
+      <section className="pt-24 sm:pt-32 pb-10 sm:pb-16 bg-cream">
         <Container>
           <div className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
@@ -28,9 +28,9 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Form Section */}
-      <section className="py-20 bg-white">
+      <section className="py-12 sm:py-20 bg-white">
         <Container>
-          <div className="grid lg:grid-cols-3 gap-16">
+          <div className="grid lg:grid-cols-3 gap-10 lg:gap-16">
             {/* Contact Form */}
             <div className="lg:col-span-2">
               <Card padding="lg">
@@ -147,13 +147,13 @@ export default function ContactPage() {
                 <div className="space-y-4">
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center flex-shrink-0">
-                      <svg className="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-5 h-5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                       </svg>
                     </div>
                     <div>
                       <p className="text-body-sm font-medium text-charcoal">Email</p>
-                      <a href="mailto:hello@goldiegrace.com" className="text-body-sm text-gold hover:underline">
+                      <a href="mailto:hello@goldiegrace.com" className="text-body-sm text-gold [@media(hover:hover)]:hover:underline">
                         hello@goldiegrace.com
                       </a>
                     </div>
@@ -161,13 +161,13 @@ export default function ContactPage() {
 
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center flex-shrink-0">
-                      <svg className="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
                       </svg>
                     </div>
                     <div>
                       <p className="text-body-sm font-medium text-charcoal">Instagram</p>
-                      <a href="#" className="text-body-sm text-gold hover:underline">
+                      <a href="#" className="text-body-sm text-gold [@media(hover:hover)]:hover:underline">
                         @goldiegrace
                       </a>
                     </div>
@@ -222,7 +222,7 @@ export default function ContactPage() {
       </section>
 
       {/* Map/Location Banner (Decorative) */}
-      <section className="py-20 bg-cream">
+      <section className="py-12 sm:py-20 bg-cream">
         <Container>
           <div className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
@@ -236,7 +236,7 @@ export default function ContactPage() {
               through high-quality video consultations. All you need is an internet connection
               and your makeup collection.
             </p>
-            <div className="mt-8 flex justify-center gap-8">
+            <div className="mt-8 flex flex-wrap justify-center gap-4 sm:gap-8">
               <div className="text-center">
                 <p className="font-serif text-display-md text-gold">50+</p>
                 <p className="text-body-sm text-charcoal/70">Countries Served</p>
