@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
-import { Button, Container, Divider, Card } from '@/components/ui'
+import { Button, Container, Card, FadeUp } from '@/components/ui'
 import { services, howItWorks, faqs } from '@/data/services'
 import { cn } from '@/lib/utils'
 
@@ -14,7 +14,7 @@ export default function ServicesPage() {
       {/* Page Header */}
       <section className="pt-32 pb-16 bg-cream">
         <Container>
-          <div className="text-center max-w-2xl mx-auto">
+          <FadeUp className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Luxury Experience
             </p>
@@ -24,16 +24,16 @@ export default function ServicesPage() {
             <p className="mt-4 text-body-lg text-charcoal/70">
               Your journey to confident, effortless beauty begins with a single session.
             </p>
-          </div>
+          </FadeUp>
         </Container>
       </section>
 
       {/* How It Works Steps */}
-      <section className="py-20 bg-white">
+      <section className="py-20 lg:py-32 bg-stone">
         <Container>
           <div className="grid md:grid-cols-4 gap-8">
             {howItWorks.map((item, index) => (
-              <div key={item.step} className="relative text-center">
+              <FadeUp key={item.step} delay={index * 100} className="relative text-center">
                 {/* Step Number */}
                 <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center border-2 border-gold rounded-full">
                   <span className="font-serif text-2xl text-gold">
@@ -52,42 +52,31 @@ export default function ServicesPage() {
                 <p className="text-body-sm text-charcoal/70">
                   {item.description}
                 </p>
-              </div>
+              </FadeUp>
             ))}
           </div>
         </Container>
       </section>
 
       {/* Service Tiers */}
-      <section className="py-20 bg-cream">
+      <section className="py-20 lg:py-32 bg-cream">
         <Container>
-          <div className="text-center mb-16">
+          <FadeUp className="text-center mb-16">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Choose Your Experience
             </p>
             <h2 className="font-serif text-display-md text-charcoal">
               Service Packages
             </h2>
-          </div>
+          </FadeUp>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-            {services.map((service) => (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {services.map((service, index) => (
+              <FadeUp key={service.id} delay={index * 120}>
               <Card
-                key={service.id}
-                className={cn(
-                  'relative text-center',
-                  service.popular && 'border-2 border-gold'
-                )}
+                className="text-center h-full"
                 padding="lg"
               >
-                {/* Popular Badge */}
-                {service.popular && (
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                    <span className="px-4 py-1 bg-gold text-white text-caption uppercase tracking-wider">
-                      Most Popular
-                    </span>
-                  </div>
-                )}
 
                 <h3 className="font-serif text-display-sm text-charcoal mt-2">
                   {service.name}
@@ -125,68 +114,73 @@ export default function ServicesPage() {
                   Book Now
                 </Button>
               </Card>
+              </FadeUp>
             ))}
           </div>
         </Container>
       </section>
 
       {/* What to Expect */}
-      <section className="py-20 bg-white">
+      <section className="py-20 lg:py-32 bg-stone">
         <Container>
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             {/* Image */}
-            <div className="relative">
-              <div className="aspect-[4/3] rounded-luxury overflow-hidden">
-                <Image
-                  src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&h=600&fit=crop"
-                  alt="Virtual makeup consultation"
-                  fill
-                  className="object-cover"
-                />
+            <FadeUp>
+              <div className="relative">
+                <div className="aspect-[4/3] rounded-luxury overflow-hidden">
+                  <Image
+                    src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&h=600&fit=crop"
+                    alt="Virtual makeup consultation"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
+            </FadeUp>
 
             {/* Content */}
-            <div>
-              <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
-                Your Session
-              </p>
-              <h2 className="font-serif text-display-md text-charcoal mb-6">
-                What to Expect
-              </h2>
-              <div className="space-y-4 text-body text-charcoal/70">
-                <p>
-                  Your GoldieGrace experience begins the moment you book. Before your session,
-                  you&apos;ll receive a brief questionnaire about your style preferences, skill level,
-                  and goals. This helps us match you with the perfect artist.
+            <FadeUp delay={150}>
+              <div>
+                <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+                  Your Session
                 </p>
-                <p>
-                  During your session, your artist will guide you step-by-step through your
-                  makeup application. They&apos;ll share professional tips, answer your questions,
-                  and help you understand how to work with your unique features.
-                </p>
-                <p>
-                  After your session, you&apos;ll receive a personalized summary including product
-                  recommendations and techniques covered. With our Signature and Elite packages,
-                  you&apos;ll also receive a recording to reference anytime.
-                </p>
+                <h2 className="font-serif text-display-md text-charcoal mb-6">
+                  What to Expect
+                </h2>
+                <div className="space-y-4 text-body text-charcoal/70">
+                  <p>
+                    Your GoldieGrace experience begins the moment you book. Before your session,
+                    you&apos;ll receive a brief questionnaire about your style preferences, skill level,
+                    and goals. This helps us match you with the perfect artist.
+                  </p>
+                  <p>
+                    During your session, your artist will guide you step-by-step through your
+                    makeup application. They&apos;ll share professional tips, answer your questions,
+                    and help you understand how to work with your unique features.
+                  </p>
+                  <p>
+                    After your session, you&apos;ll receive a personalized summary including product
+                    recommendations and techniques covered. With our Signature and Elite packages,
+                    you&apos;ll also receive a recording to reference anytime.
+                  </p>
+                </div>
               </div>
-            </div>
+            </FadeUp>
           </div>
         </Container>
       </section>
 
       {/* FAQ Section */}
-      <section id="faq" className="py-20 bg-cream">
+      <section id="faq" className="py-20 lg:py-32 bg-cream">
         <Container size="narrow">
-          <div className="text-center mb-12">
+          <FadeUp className="text-center mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Questions Answered
             </p>
             <h2 className="font-serif text-display-md text-charcoal">
               Frequently Asked Questions
             </h2>
-          </div>
+          </FadeUp>
 
           <div className="space-y-4">
             {faqs.map((faq, index) => (
@@ -232,9 +226,9 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-champagne via-cream to-champagne-light">
+      <section className="py-20 lg:py-32 bg-champagne">
         <Container>
-          <div className="text-center max-w-2xl mx-auto">
+          <FadeUp className="text-center max-w-2xl mx-auto">
             <h2 className="font-serif text-display-lg text-charcoal">
               Still Have Questions?
             </h2>
@@ -250,7 +244,7 @@ export default function ServicesPage() {
                 Meet Our Artists
               </Button>
             </div>
-          </div>
+          </FadeUp>
         </Container>
       </section>
     </>

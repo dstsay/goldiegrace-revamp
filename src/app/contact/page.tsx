@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { Button, Container, Card } from '@/components/ui'
+import { Button, Container, Card, FadeUp } from '@/components/ui'
 
 export const metadata = {
   title: 'Contact | GoldieGrace',
@@ -10,9 +10,9 @@ export default function ContactPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="pt-24 sm:pt-32 pb-10 sm:pb-16 bg-cream">
+      <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
         <Container>
-          <div className="text-center max-w-2xl mx-auto">
+          <FadeUp className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Get in Touch
             </p>
@@ -23,20 +23,19 @@ export default function ContactPage() {
               Ready to elevate your beauty routine? Fill out the form below and we&apos;ll help you
               find the perfect session.
             </p>
-          </div>
+          </FadeUp>
         </Container>
       </section>
 
       {/* Contact Form Section */}
-      <section className="py-12 sm:py-20 bg-white">
+      <section className="py-20 sm:py-32 bg-stone">
         <Container>
           <div className="grid lg:grid-cols-3 gap-10 lg:gap-16">
             {/* Contact Form */}
-            <div className="lg:col-span-2">
+            <FadeUp className="lg:col-span-2">
               <Card padding="lg">
                 <form className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-6">
-                    {/* First Name */}
                     <div>
                       <label htmlFor="firstName" className="block text-body-sm font-medium text-charcoal mb-2">
                         First Name
@@ -49,8 +48,6 @@ export default function ContactPage() {
                         placeholder="Your first name"
                       />
                     </div>
-
-                    {/* Last Name */}
                     <div>
                       <label htmlFor="lastName" className="block text-body-sm font-medium text-charcoal mb-2">
                         Last Name
@@ -65,7 +62,6 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  {/* Email */}
                   <div>
                     <label htmlFor="email" className="block text-body-sm font-medium text-charcoal mb-2">
                       Email Address
@@ -79,7 +75,6 @@ export default function ContactPage() {
                     />
                   </div>
 
-                  {/* Phone */}
                   <div>
                     <label htmlFor="phone" className="block text-body-sm font-medium text-charcoal mb-2">
                       Phone Number <span className="text-charcoal/50">(Optional)</span>
@@ -93,7 +88,6 @@ export default function ContactPage() {
                     />
                   </div>
 
-                  {/* Service Interest */}
                   <div>
                     <label htmlFor="service" className="block text-body-sm font-medium text-charcoal mb-2">
                       Service Interest
@@ -112,7 +106,6 @@ export default function ContactPage() {
                     </select>
                   </div>
 
-                  {/* Message */}
                   <div>
                     <label htmlFor="message" className="block text-body-sm font-medium text-charcoal mb-2">
                       Message
@@ -126,7 +119,6 @@ export default function ContactPage() {
                     />
                   </div>
 
-                  {/* Submit Button */}
                   <div className="pt-4">
                     <Button type="submit" variant="primary" size="lg" className="w-full md:w-auto">
                       Send Message
@@ -134,16 +126,14 @@ export default function ContactPage() {
                   </div>
                 </form>
               </Card>
-            </div>
+            </FadeUp>
 
             {/* Contact Info Sidebar */}
-            <div className="space-y-8">
-              {/* Contact Details */}
+            <FadeUp delay={150} className="space-y-8">
               <Card padding="lg">
                 <h3 className="font-serif text-display-sm text-charcoal mb-6">
                   Contact Information
                 </h3>
-
                 <div className="space-y-4">
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center flex-shrink-0">
@@ -158,7 +148,6 @@ export default function ContactPage() {
                       </a>
                     </div>
                   </div>
-
                   <div className="flex items-start gap-4">
                     <div className="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center flex-shrink-0">
                       <svg className="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -175,12 +164,10 @@ export default function ContactPage() {
                 </div>
               </Card>
 
-              {/* Hours */}
               <Card padding="lg">
                 <h3 className="font-serif text-display-sm text-charcoal mb-6">
                   Consultation Hours
                 </h3>
-
                 <div className="space-y-3 text-body-sm">
                   <div className="flex justify-between">
                     <span className="text-charcoal/70">Monday - Friday</span>
@@ -195,13 +182,11 @@ export default function ContactPage() {
                     <span className="text-charcoal font-medium">By Appointment</span>
                   </div>
                 </div>
-
                 <p className="mt-4 text-caption text-charcoal/50">
                   All times shown in Eastern Time (ET)
                 </p>
               </Card>
 
-              {/* Decorative Image */}
               <div className="relative aspect-square rounded-luxury overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&fit=crop"
@@ -209,22 +194,22 @@ export default function ContactPage() {
                   fill
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 to-transparent" />
+                <div className="absolute inset-0 bg-charcoal/25" />
                 <div className="absolute bottom-4 left-4 right-4">
                   <p className="font-serif text-lg text-white">
                     Your beauty journey starts here
                   </p>
                 </div>
               </div>
-            </div>
+            </FadeUp>
           </div>
         </Container>
       </section>
 
-      {/* Map/Location Banner (Decorative) */}
-      <section className="py-12 sm:py-20 bg-cream">
+      {/* Stats Section */}
+      <section className="py-20 sm:py-32 bg-cream">
         <Container>
-          <div className="text-center max-w-2xl mx-auto">
+          <FadeUp className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Virtual Consultations
             </p>
@@ -250,7 +235,7 @@ export default function ContactPage() {
                 <p className="text-body-sm text-charcoal/70">Average Rating</p>
               </div>
             </div>
-          </div>
+          </FadeUp>
         </Container>
       </section>
     </>
