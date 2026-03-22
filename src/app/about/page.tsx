@@ -34,7 +34,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="aspect-[4/5] rounded-luxury overflow-hidden">
                   <Image
-                    src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&h=750&fit=crop"
+                    src="/goldie-grace3N3A0350.jpg"
                     alt="Founder of GoldieGrace"
                     fill
                     className="object-cover"
@@ -249,7 +249,7 @@ export default function AboutPage() {
       <section className="py-20 sm:py-32 bg-charcoal relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <Image
-            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1920&h=600&fit=crop"
+            src="/goldie-grace-3N3A0215.jpg"
             alt=""
             fill
             className="object-cover"

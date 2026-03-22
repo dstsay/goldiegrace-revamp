@@ -15,6 +15,10 @@
     @apply font-serif;
   }
 
+  h1, h2 {
+    @apply uppercase tracking-wide;
+  }
+
   p, span, a, button, input, textarea {
     @apply font-sans;
   }

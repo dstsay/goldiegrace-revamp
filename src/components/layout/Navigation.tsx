@@ -32,79 +32,61 @@ export function Navigation() {
       )}
     >
       <Container>
-        <div className="flex items-center justify-between h-20 md:h-28">
-          {/* Logo */}
+        {/* Logo row — centered, mobile hamburger absolute right */}
+        <div className="relative flex items-center justify-center h-20 md:h-28">
           <Link href="/" className="flex items-center">
             <Image
-              src="/logo.png"
+              src="/goldie-grace-logo.png"
               alt="Goldie Grace"
               width={320}
               height={120}
-              className="h-16 md:h-24 w-auto"
+              className="h-14 md:h-20 w-auto"
               priority
             />
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
-            {mainNavItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={cn(
-                  'font-sans text-sm uppercase tracking-widest relative',
-                  'after:absolute after:bottom-0 after:left-0 after:right-0',
-                  'after:h-px after:bg-gold',
-                  'after:scale-x-0 [@media(hover:hover)]:hover:after:scale-x-100',
-                  'after:transition-transform after:origin-left',
-                  'transition-colors duration-300',
-                  'text-charcoal [@media(hover:hover)]:hover:text-gold',
-                  pathname === item.href && 'after:scale-x-100'
-                )}
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-
-          {/* CTA Link */}
-          <div className="hidden md:block">
-            <Link
-              href="/contact"
-              className="font-sans text-xs uppercase tracking-[0.18em] text-charcoal transition-colors duration-300 [@media(hover:hover)]:hover:text-gold underline"
-            >
-              Book Now
-            </Link>
-          </div>
-
-          {/* Mobile Menu Button */}
+          {/* Mobile Menu Button — absolute right */}
           <button
-            className="md:hidden min-w-[44px] min-h-[44px] flex items-center justify-center"
+            className="absolute right-0 md:hidden min-w-[44px] min-h-[44px] flex items-center justify-center"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
             aria-expanded={isMobileMenuOpen}
           >
             <div className="w-6 h-5 flex flex-col justify-between">
-              <span
-                className={cn(
-                  'w-full h-0.5 bg-charcoal transition-all duration-300',
-                  isMobileMenuOpen && 'rotate-45 translate-y-2'
-                )}
-              />
-              <span
-                className={cn(
-                  'w-full h-0.5 bg-charcoal transition-all duration-300',
-                  isMobileMenuOpen && 'opacity-0'
-                )}
-              />
-              <span
-                className={cn(
-                  'w-full h-0.5 bg-charcoal transition-all duration-300',
-                  isMobileMenuOpen && '-rotate-45 -translate-y-2'
-                )}
-              />
+              <span className={cn('w-full h-0.5 bg-charcoal transition-all duration-300', isMobileMenuOpen && 'rotate-45 translate-y-2')} />
+              <span className={cn('w-full h-0.5 bg-charcoal transition-all duration-300', isMobileMenuOpen && 'opacity-0')} />
+              <span className={cn('w-full h-0.5 bg-charcoal transition-all duration-300', isMobileMenuOpen && '-rotate-45 -translate-y-2')} />
             </div>
           </button>
+        </div>
+
+        {/* Desktop nav links — centered row below logo */}
+        <div className="hidden md:flex items-center justify-center gap-10 pb-5 border-t border-taupe/30 pt-4">
+          {mainNavItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={cn(
+                'font-sans text-xs uppercase tracking-widest relative',
+                'after:absolute after:bottom-0 after:left-0 after:right-0',
+                'after:h-px after:bg-gold',
+                'after:scale-x-0 [@media(hover:hover)]:hover:after:scale-x-100',
+                'after:transition-transform after:origin-left',
+                'transition-colors duration-300',
+                'text-charcoal [@media(hover:hover)]:hover:text-gold',
+                pathname === item.href && 'after:scale-x-100'
+              )}
+            >
+              {item.label}
+            </Link>
+          ))}
+          <span className="text-taupe/50 text-xs select-none">|</span>
+          <Link
+            href="/contact"
+            className="font-sans text-xs uppercase tracking-widest text-charcoal transition-colors duration-300 [@media(hover:hover)]:hover:text-gold"
+          >
+            Book Now
+          </Link>
         </div>
       </Container>
 
@@ -118,7 +100,7 @@ export function Navigation() {
         )}
       >
         <Container>
-          <div className="py-4 space-y-1">
+          <div className="py-4 space-y-1 text-center">
             {mainNavItems.map((item) => (
               <Link
                 key={item.href}

@@ -24,8 +24,8 @@ export default function HomePage() {
         {/* Subtle dark overlay */}
         <div className="absolute inset-0 bg-charcoal/25" aria-hidden="true" />
 
-        {/* Content — anchored to bottom-left */}
-        <div className="relative z-10 flex flex-col justify-end min-h-screen pb-20 lg:pb-32 px-6 sm:px-10 lg:px-20">
+        {/* Content — centered */}
+        <div className="relative z-10 flex flex-col justify-center items-center min-h-screen px-6 sm:px-10 lg:px-20 text-center">
           <div className="max-w-4xl">
             <p className="font-sans text-xs uppercase tracking-[0.25em] text-white/60 mb-8">
               Luxury Beauty Concierge
@@ -33,10 +33,10 @@ export default function HomePage() {
             <h1 className="font-display text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-light tracking-tight">
               Refined<br />Beauty
             </h1>
-            <p className="mt-8 text-body-lg text-white/70 max-w-md leading-relaxed">
+            <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
               Personalized video consultations with professional makeup artists.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-6">
+            <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center">
               <Button href="/contact" variant="primary" size="lg">
                 Book a Session
               </Button>
@@ -145,7 +145,7 @@ export default function HomePage() {
             <FadeUp delay={0} className="space-y-3 md:space-y-4">
               <div className="relative aspect-[3/4] rounded-luxury overflow-hidden group">
                 <Image
-                  src="/gallery/elegant-woman.png"
+                  src="/gallery/goldie-grace-makeup-model-3N3A0285.jpg"
                   alt="Elegant woman applying makeup"
                   fill
                   sizes={IMAGE_SIZES.GALLERY_GRID}
@@ -185,7 +185,7 @@ export default function HomePage() {
             <FadeUp delay={200} className="space-y-3 md:space-y-4">
               <div className="relative aspect-[3/4] rounded-luxury overflow-hidden group">
                 <Image
-                  src="/gallery/professional-woman.png"
+                  src="/gallery/goldie-grace-3N3A0234.jpg"
                   alt="Professional woman in cream blazer"
                   fill
                    sizes={IMAGE_SIZES.GALLERY_GRID}
@@ -194,7 +194,7 @@ export default function HomePage() {
               </div>
               <div className="relative aspect-square rounded-luxury overflow-hidden group">
                 <Image
-                  src="/gallery/makeup-application.png"
+                  src="/gallery/goldie-grace-makeup-model3N3A0191.jpg"
                   alt="Makeup application close-up"
                   fill
                    sizes={IMAGE_SIZES.GALLERY_GRID}
