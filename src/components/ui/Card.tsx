@@ -16,9 +16,9 @@ export function Card({
   hover = true,
 }: CardProps) {
   const variants = {
-    elevated: 'bg-white shadow-luxury',
-    outlined: 'border border-gold/20 bg-white/50',
-    flat: 'bg-cream-100',
+    elevated: 'bg-stone',
+    outlined: 'border border-charcoal/10 bg-stone/50',
+    flat: 'bg-champagne',
   }
 
   const paddings = {
@@ -29,7 +29,7 @@ export function Card({
   }
 
   const hoverStyles = hover
-    ? 'transition-all duration-300 [@media(hover:hover)]:hover:shadow-luxury-hover [@media(hover:hover)]:hover:border-gold/30'
+    ? 'transition-all duration-300 [@media(hover:hover)]:hover:border-charcoal/20'
     : ''
 
   return (

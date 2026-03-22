@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Playfair_Display, Montserrat, Cormorant_Garamond } from 'next/font/google'
 import { Navigation } from '@/components/layout/Navigation'
 import { Footer } from '@/components/layout/Footer'
+import { ScrollProgressBar } from '@/components/layout/ScrollProgressBar'
 import './globals.css'
 
 const playfair = Playfair_Display({
@@ -28,7 +29,7 @@ const cormorant = Cormorant_Garamond({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#FBF5EB',
+  themeColor: '#f6f3ee',
 }
 
 export const metadata: Metadata = {
@@ -73,6 +74,7 @@ export default function RootLayout({
       className={`${playfair.variable} ${montserrat.variable} ${cormorant.variable}`}
     >
       <body className="min-h-screen flex flex-col">
+        <ScrollProgressBar />
         <Navigation />
         <main className="flex-1">{children}</main>
         <Footer />

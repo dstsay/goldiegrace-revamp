@@ -6,7 +6,6 @@ import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
 import { Container } from '@/components/ui/Container'
-import { Button } from '@/components/ui/Button'
 import { mainNavItems } from '@/data/navigation'
 
 export function Navigation() {
@@ -28,7 +27,7 @@ export function Navigation() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-400',
         isScrolled || !isHome
-          ? 'bg-cream/95 backdrop-blur-sm shadow-luxury border-b border-gold/10'
+          ? 'bg-cream/95 backdrop-blur-sm'
           : 'bg-cream/60 backdrop-blur-sm'
       )}
     >
@@ -68,11 +67,14 @@ export function Navigation() {
             ))}
           </div>
 
-          {/* CTA Button */}
+          {/* CTA Link */}
           <div className="hidden md:block">
-            <Button href="/contact" variant="primary" size="sm">
+            <Link
+              href="/contact"
+              className="font-sans text-xs uppercase tracking-[0.18em] text-charcoal transition-colors duration-300 [@media(hover:hover)]:hover:text-gold underline"
+            >
               Book Now
-            </Button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -110,7 +112,7 @@ export function Navigation() {
       <div
         className={cn(
           'md:hidden absolute top-full left-0 right-0',
-          'bg-cream/98 backdrop-blur-sm border-b border-gold/10',
+          'bg-cream backdrop-blur-sm border-b border-gold/10',
           'transition-all duration-300 overflow-hidden',
           isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         )}
@@ -131,10 +133,14 @@ export function Navigation() {
                 {item.label}
               </Link>
             ))}
-            <div className="pt-3">
-              <Button href="/contact" variant="primary" size="md" className="w-full">
+            <div className="pt-3 pb-2">
+              <Link
+                href="/contact"
+                className="block font-sans text-sm uppercase tracking-widest py-3 text-charcoal transition-colors active:text-gold"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
                 Book Now
-              </Button>
+              </Link>
             </div>
           </div>
         </Container>

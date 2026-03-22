@@ -22,6 +22,7 @@ export function Button({
 }: ButtonProps) {
   const baseStyles =
     'inline-flex items-center justify-center ' +
+    'w-full sm:w-auto ' +
     'font-sans font-medium uppercase tracking-widest ' +
     'rounded-luxury ' +
     'transition-all duration-300 ' +
@@ -30,13 +31,11 @@ export function Button({
 
   const variants = {
     primary:
-      'bg-gold text-white shadow-gold ' +
-      '[@media(hover:hover)]:hover:shadow-gold-hover ' +
-      '[@media(hover:hover)]:hover:-translate-y-0.5',
+      'bg-gold text-white ' +
+      '[@media(hover:hover)]:hover:bg-gold/90',
     secondary:
       'bg-charcoal text-white ' +
-      '[@media(hover:hover)]:hover:bg-charcoal-light ' +
-      '[@media(hover:hover)]:hover:-translate-y-0.5',
+      '[@media(hover:hover)]:hover:bg-charcoal-light',
     outline:
       'border-2 border-gold text-gold bg-transparent ' +
       '[@media(hover:hover)]:hover:bg-gold ' +

@@ -26,11 +26,11 @@
   }
 
   .text-gradient-gold {
-    @apply bg-gradient-to-r from-gold-600 via-gold to-gold-400 bg-clip-text text-transparent;
+    @apply text-charcoal;
   }
 
   .border-gradient-gold {
-    border-image: linear-gradient(90deg, transparent, #D4AF37, transparent) 1;
+    border-image: linear-gradient(90deg, transparent, #d9b76d, transparent) 1;
   }
 }
 

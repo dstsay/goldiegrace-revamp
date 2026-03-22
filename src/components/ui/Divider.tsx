@@ -1,3 +1,6 @@
+'use client'
+
+import { useEffect, useRef, useState } from 'react'
 import { cn } from '@/lib/utils'
 
 interface DividerProps {
@@ -6,20 +9,41 @@ interface DividerProps {
   text?: string
 }
 
+function ShimmerLine({ className }: { className?: string }) {
+  const [isVisible, setIsVisible] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.5 }
+    )
+    if (ref.current) observer.observe(ref.current)
+    return () => observer.disconnect()
+  }, [])
+
+  return (
+    <div ref={ref} className={cn('relative overflow-hidden bg-taupe', className)}>
+      <div
+        className="absolute inset-0 bg-gradient-to-r from-transparent via-gold/50 to-transparent transition-transform duration-1000 ease-in-out"
+        style={{ transform: isVisible ? 'translateX(200%)' : 'translateX(-200%)' }}
+      />
+    </div>
+  )
+}
+
 export function Divider({ className, variant = 'simple', text }: DividerProps) {
   if (variant === 'ornamental') {
     return (
       <div className={cn('flex items-center justify-center gap-4 py-6 sm:py-8', className)}>
-        <div className="h-px w-16 bg-gradient-to-r from-transparent to-gold/50" />
-        <svg
-          className="w-5 h-5 sm:w-6 sm:h-6 text-gold"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
-        </svg>
-        <div className="h-px w-16 bg-gradient-to-l from-transparent to-gold/50" />
+        <ShimmerLine className="h-px w-16" />
+        <div className="w-1 h-1 rounded-full bg-gold" aria-hidden="true" />
+        <ShimmerLine className="h-px w-16" />
       </div>
     )
   }
@@ -27,16 +51,14 @@ export function Divider({ className, variant = 'simple', text }: DividerProps) {
   if (variant === 'text' && text) {
     return (
       <div className={cn('flex items-center gap-4 py-4 sm:py-6', className)}>
-        <div className="flex-1 h-px bg-gradient-to-r from-transparent to-gold/30" />
-        <span className="font-sans text-caption uppercase tracking-widest text-gold">
+        <ShimmerLine className="flex-1 h-px" />
+        <span className="font-sans text-caption uppercase tracking-widest text-charcoal/40">
           {text}
         </span>
-        <div className="flex-1 h-px bg-gradient-to-l from-transparent to-gold/30" />
+        <ShimmerLine className="flex-1 h-px" />
       </div>
     )
   }
 
-  return (
-    <div className={cn('h-px bg-gradient-to-r from-transparent via-gold/30 to-transparent', className)} />
-  )
+  return <ShimmerLine className={cn('h-px', className)} />
 }
