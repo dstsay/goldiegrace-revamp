@@ -15,7 +15,7 @@ export default function ServicesPage() {
       <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
              Luxury Experience
             </p>
             <h1 className="font-serif text-display-xl text-charcoal">
@@ -62,7 +62,7 @@ export default function ServicesPage() {
       <section className="py-20 lg:py-32 bg-cream">
         <Container>
           <FadeUp className="text-center mb-16">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Choose Your Experience
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">
@@ -141,7 +141,7 @@ export default function ServicesPage() {
             {/* Content */}
             <FadeUp delay={150}>
               <div>
-                <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+                <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   Your Session
                 </p>
                 <h2 className="font-serif text-display-lg text-charcoal mb-6">
@@ -174,7 +174,7 @@ export default function ServicesPage() {
       <section id="faq" className="py-20 lg:py-32 bg-cream">
         <Container size="narrow">
           <FadeUp className="text-center mb-12">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Questions Answered
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">

@@ -63,7 +63,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-32 bg-stone">
         <Container>
           <FadeUp className="text-center mb-10 md:mb-12">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               How We Help
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">
@@ -133,7 +133,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-32 bg-cream">
         <Container>
           <FadeUp className="text-center mb-10 md:mb-12">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Luxury Lifestyle
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">
@@ -231,7 +231,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-32 bg-stone">
         <Container size="narrow">
           <FadeUp className="text-center mb-10 md:mb-12">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Client Stories
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">
@@ -286,7 +286,7 @@ export default function HomePage() {
       <section className="py-20 lg:py-32 bg-champagne">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Begin Your Journey
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">

@@ -14,7 +14,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <Link href="/" className="inline-block">
                   <Image
-                      src="/goldie-grace-symbol-icon.png"
+                      src="/gallery/goldie-grace-icon-transparent.png"
                       alt="Goldie Grace"
                       width={300}
                       height={120}

@@ -13,7 +13,7 @@ export default function AboutPage() {
       <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Our Story
             </p>
             <h1 className="font-serif text-display-xl text-charcoal">
@@ -45,7 +45,7 @@ export default function AboutPage() {
 
             <FadeUp delay={150}>
               <div>
-                <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+                <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   The Vision
                 </p>
                 <h2 className="font-serif text-display-lg text-charcoal mb-6">
@@ -88,7 +88,7 @@ export default function AboutPage() {
       <section className="py-20 sm:py-32 bg-cream">
         <Container>
           <FadeUp className="text-center mb-10 sm:mb-16">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               What We Stand For
             </p>
             <h2 className="font-serif text-display-lg text-charcoal">
@@ -151,7 +151,7 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             <FadeUp>
               <div>
-                <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+                <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   The GoldieGrace Difference
                 </p>
                 <h2 className="font-serif text-display-lg text-charcoal mb-8">

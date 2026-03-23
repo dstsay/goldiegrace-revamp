@@ -14,7 +14,7 @@ const config: Config = {
           DEFAULT: '#f6f3ee',   // primary background
         },
         stone: {
-          DEFAULT: '#f9f6f5',   // light surface (replaces white sections/cards)
+          DEFAULT: '#faf6f2',   // light surface (replaces white sections/cards)
         },
         champagne: {
           DEFAULT: '#efe6db',   // secondary background, CTA sections
