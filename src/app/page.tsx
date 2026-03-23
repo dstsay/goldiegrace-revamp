@@ -1,5 +1,6 @@
 import Image from 'next/image'
-import { Button, Container, Card, FadeUp, ParallaxHero, SplitHeading } from '@/components/ui'
+import { Button, Container, Card } from '@/components/ui'
+import { FadeUp, ParallaxHero, SplitHeading } from '@/components/motion'
 import { testimonials } from '@/data/testimonials'
 
 export default function HomePage() {

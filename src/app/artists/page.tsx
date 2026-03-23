@@ -1,5 +1,7 @@
 import Image from 'next/image'
-import { Button, Container, FadeUp } from '@/components/ui'
+import { Button, Container } from '@/components/ui'
+import { FadeUp } from '@/components/motion'
+import { PageHeader } from '@/components/sections/shared/PageHeader'
 import { artists } from '@/data/artists'
 
 export const metadata = {
@@ -10,23 +12,12 @@ export const metadata = {
 export default function ArtistsPage() {
   return (
     <>
-      {/* Page Header */}
-      <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
-        <Container>
-          <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Meet Our Team
-            </p>
-            <h1 className="font-serif text-display-xl text-charcoal">
-              Expert Makeup Artists
-            </h1>
-            <p className="mt-4 text-body-lg text-charcoal/70">
-              Our hand-selected artists bring years of experience, passion, and expertise to every consultation.
-              Find your perfect match.
-            </p>
-          </FadeUp>
-        </Container>
-      </section>
+      <PageHeader
+        eyebrow="Meet Our Team"
+        heading="Expert Makeup Artists"
+        description="Our hand-selected artists bring years of experience, passion, and expertise to every consultation. Find your perfect match."
+        headingFont="serif"
+      />
 
       {/* Artist Grid */}
       <section className="py-20 sm:py-32 bg-stone">

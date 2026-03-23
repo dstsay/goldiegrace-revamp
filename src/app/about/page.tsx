@@ -1,5 +1,7 @@
 import Image from 'next/image'
-import { Button, Container, Divider, Card, FadeUp } from '@/components/ui'
+import { Button, Container, Divider, Card } from '@/components/ui'
+import { FadeUp } from '@/components/motion'
+import { PageHeader } from '@/components/sections/shared/PageHeader'
 
 export const metadata = {
   title: 'About | GoldieGrace',
@@ -9,22 +11,11 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <>
-      {/* Page Header */}
-      <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
-        <Container>
-          <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Our Story
-            </p>
-            <h1 className="font-elegant text-display-xl text-charcoal">
-              About GoldieGrace
-            </h1>
-            <p className="mt-4 text-body-lg text-charcoal/70">
-              Redefining beauty consultations for the modern woman who values elegance, expertise, and convenience.
-            </p>
-          </FadeUp>
-        </Container>
-      </section>
+      <PageHeader
+        eyebrow="Our Story"
+        heading="About GoldieGrace"
+        description="Redefining beauty consultations for the modern woman who values elegance, expertise, and convenience."
+      />
 
       {/* Story Section */}
       <section className="py-20 sm:py-32 bg-stone">

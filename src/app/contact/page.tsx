@@ -1,5 +1,7 @@
 import Image from 'next/image'
-import { Button, Container, Card, FadeUp } from '@/components/ui'
+import { Button, Container, Card } from '@/components/ui'
+import { FadeUp } from '@/components/motion'
+import { PageHeader } from '@/components/sections/shared/PageHeader'
 
 export const metadata = {
   title: 'Contact | GoldieGrace',
@@ -9,23 +11,11 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <>
-      {/* Page Header */}
-      <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
-        <Container>
-          <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Get in Touch
-            </p>
-            <h1 className="font-elegant text-display-xl text-charcoal">
-              Book Your Session
-            </h1>
-            <p className="mt-4 text-body-lg text-charcoal/70">
-              Ready to elevate your beauty routine? Fill out the form below and we&apos;ll help you
-              find the perfect session.
-            </p>
-          </FadeUp>
-        </Container>
-      </section>
+      <PageHeader
+        eyebrow="Get in Touch"
+        heading="Book Your Session"
+        description="Ready to elevate your beauty routine? Fill out the form below and we'll help you find the perfect session."
+      />
 
       {/* Contact Form Section */}
       <section className="py-20 sm:py-32 bg-stone">
