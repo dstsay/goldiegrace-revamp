@@ -115,7 +115,7 @@ export default function ServicesPage() {
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
                   <p>
-                    Your GoldieGrace experience begins the moment you book. Before your session,
+                    Your Goldie Grace experience begins the moment you book. Before your session,
                     you&apos;ll receive a brief questionnaire about your style preferences, skill level,
                     and goals. This helps us match you with the perfect artist.
                   </p>

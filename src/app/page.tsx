@@ -20,7 +20,7 @@ export default function HomePage() {
         <ParallaxHero
           src="/goldie-grace-makeup-models-3N3A0264.jpg"
           mobileSrc="/gallery/goldie-grace-3N3A0234.jpg"
-          alt="GoldieGrace — luxury beauty and lifestyle"
+          alt="Goldie Grace — luxury beauty and lifestyle"
         />
 
         {/* Subtle dark overlay */}
@@ -69,7 +69,7 @@ export default function HomePage() {
               How We Help
             </p>
             <h2 className="font-elegant text-display-lg text-charcoal">
-              The GoldieGrace Experience
+              The Goldie Grace Experience
             </h2>
           </FadeUp>
 

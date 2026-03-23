@@ -4,8 +4,8 @@ import { FadeUp } from '@/components/motion'
 import { PageHeader } from '@/components/sections/shared/PageHeader'
 
 export const metadata = {
-  title: 'About | GoldieGrace',
-  description: 'Learn about GoldieGrace and our mission to empower modern women through personalized beauty consultations.',
+  title: 'About | Goldie Grace',
+  description: 'Learn about Goldie Grace and our mission to empower modern women through personalized beauty consultations.',
 }
 
 export default function AboutPage() {
@@ -13,7 +13,7 @@ export default function AboutPage() {
     <>
       <PageHeader
         eyebrow="Our Story"
-        heading="About GoldieGrace"
+        heading="About Goldie Grace"
         description="Redefining beauty consultations for the modern woman who values elegance, expertise, and convenience."
       />
 
@@ -26,7 +26,7 @@ export default function AboutPage() {
                 <div className="aspect-[4/5] rounded-luxury overflow-hidden">
                   <Image
                     src="/goldie-grace3N3A0350.jpg"
-                    alt="Founder of GoldieGrace"
+                    alt="Founder of Goldie Grace"
                     fill
                     className="object-cover"
                   />
@@ -44,7 +44,7 @@ export default function AboutPage() {
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
                   <p>
-                    GoldieGrace was born from a simple belief: every woman deserves access to professional
+                    Goldie Grace was born from a simple belief: every woman deserves access to professional
                     beauty guidance that celebrates her unique features and fits her lifestyle.
                   </p>
                   <p>
@@ -53,7 +53,7 @@ export default function AboutPage() {
                     artist directly to women everywhere.
                   </p>
                   <p>
-                    Today, GoldieGrace connects discerning women with top-tier makeup artists through
+                    Today, Goldie Grace connects discerning women with top-tier makeup artists through
                     intimate video consultations. Using the products you already own and love, our
                     artists teach you techniques tailored specifically to your features, preferences,
                     and goals.
@@ -143,7 +143,7 @@ export default function AboutPage() {
             <FadeUp>
               <div>
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-                  The GoldieGrace Difference
+                  The Goldie Grace Difference
                 </p>
                 <h2 className="font-elegant text-display-lg text-charcoal mb-8">
                   Why Choose Us
@@ -252,7 +252,7 @@ export default function AboutPage() {
               Ready to Begin Your Journey?
             </h2>
             <p className="mt-4 text-body-lg text-white/70">
-              Join thousands of women who have discovered their beauty potential with GoldieGrace.
+              Join thousands of women who have discovered their beauty potential with Goldie Grace.
             </p>
             <div className="mt-8">
               <Button href="/contact" variant="primary" size="lg">

@@ -119,7 +119,7 @@ export function Footer() {
         {/* Bottom Footer */}
         <div className="py-6 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-body-sm text-charcoal/50">
-            &copy; {new Date().getFullYear()} GoldieGrace. All rights reserved.
+            &copy; {new Date().getFullYear()} Goldie Grace. All rights reserved.
           </p>
           <p className="text-body-sm text-charcoal/50">
             Designed with love for modern women everywhere.

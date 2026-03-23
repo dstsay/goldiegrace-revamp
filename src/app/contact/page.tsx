@@ -4,7 +4,7 @@ import { FadeUp } from '@/components/motion'
 import { PageHeader } from '@/components/sections/shared/PageHeader'
 
 export const metadata = {
-  title: 'Contact | GoldieGrace',
+  title: 'Contact | Goldie Grace',
   description: 'Book your private makeup consultation or get in touch with our team. We\'re here to help you elevate your beauty routine.',
 }
 

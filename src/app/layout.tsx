@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? 'https://goldiegrace.com'
   ),
-  title: 'GoldieGrace | Refined Beauty for the Modern Woman',
+  title: 'Goldie Grace | Refined Beauty for the Modern Woman',
   description:
     'Elevate your beauty routine with personalized, one-on-one video consultations with professional makeup artists. Private makeup lessons from the comfort of your own vanity.',
   keywords: [
@@ -59,8 +59,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    siteName: 'GoldieGrace',
-    title: 'GoldieGrace | Refined Beauty for the Modern Woman',
+    siteName: 'Goldie Grace',
+    title: 'Goldie Grace | Refined Beauty for the Modern Woman',
     description:
       'Elevate your beauty routine with personalized, one-on-one video consultations with professional makeup artists.',
   },

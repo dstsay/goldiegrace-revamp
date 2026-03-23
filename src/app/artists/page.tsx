@@ -6,7 +6,7 @@ import { ArtistCard } from '@/components/sections/artists/ArtistCard'
 import { artists } from '@/data/artists'
 
 export const metadata = {
-  title: 'Our Artists | GoldieGrace',
+  title: 'Our Artists | Goldie Grace',
   description: 'Meet our curated team of professional makeup artists ready to guide you through your beauty journey.',
 }
 
@@ -47,7 +47,7 @@ export default function ArtistsPage() {
             <FadeUp>
               <div>
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-                  The GoldieGrace Standard
+                  The Goldie Grace Standard
                 </p>
                 <h2 className="font-elegant text-display-lg text-charcoal mb-6">
                   What Sets Our Artists Apart

@@ -1,7 +1,7 @@
 export const testimonials = [
   {
     id: 1,
-    quote: 'GoldieGrace completely transformed how I approach makeup. My artist taught me techniques I\'ve been using every day since. Worth every penny!',
+    quote: 'Goldie Grace completely transformed how I approach makeup. My artist taught me techniques I\'ve been using every day since. Worth every penny!',
     name: 'Sarah Mitchell',
     title: 'Marketing Executive',
     image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop',
