@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { Button, Container, Card, FadeUp, ParallaxHero } from '@/components/ui'
+import { Button, Container, Card, FadeUp, ParallaxHero, SplitHeading } from '@/components/ui'
 import { testimonials } from '@/data/testimonials'
 
 export default function HomePage() {
@@ -31,9 +31,10 @@ export default function HomePage() {
             <p className="font-sans text-xs uppercase tracking-[0.25em] text-white/60 mb-8">
               Luxury Beauty Concierge
             </p>
-            <h1 className="font-display text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-light tracking-tight">
-              Refined<br />Beauty
-            </h1>
+            <SplitHeading
+              lines={['Refined', 'Beauty']}
+              className="font-display text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-light tracking-tight"
+            />
             <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
               Personalized video consultations with professional makeup artists.
             </p>
