@@ -128,8 +128,16 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {services.map((service, index) => (
               <FadeUp key={service.id} delay={index * 120}>
+              <div className={`relative${service.popular ? ' mt-4' : ''}`}>
+                {service.popular && (
+                  <div className="absolute -top-4 left-0 right-0 flex justify-center z-10">
+                    <span className="bg-gold text-cream font-sans text-caption uppercase tracking-widest px-5 py-1.5 text-xs">
+                      Most Popular
+                    </span>
+                  </div>
+                )}
               <Card
-                className="text-center h-full"
+                className={`text-center h-full${service.popular ? ' border border-gold' : ''}`}
                 padding="lg"
               >
 
@@ -169,6 +177,7 @@ export default function ServicesPage() {
                   Book Now
                 </Button>
               </Card>
+              </div>
               </FadeUp>
             ))}
           </div>
