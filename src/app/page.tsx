@@ -18,6 +18,7 @@ export default function HomePage() {
         {/* Parallax background image */}
         <ParallaxHero
           src="/goldie-grace-makeup-models-3N3A0264.jpg"
+          mobileSrc="/gallery/goldie-grace-3N3A0191.jpg"
           alt="GoldieGrace — luxury beauty and lifestyle"
         />
 
@@ -65,7 +66,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               How We Help
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               The GoldieGrace Experience
             </h2>
           </FadeUp>
@@ -135,7 +136,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Luxury Lifestyle
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               A Glimpse of Elegance
             </h2>
           </FadeUp>
@@ -233,7 +234,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Client Stories
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               What Our Clients Say
             </h2>
           </FadeUp>

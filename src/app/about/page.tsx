@@ -48,7 +48,7 @@ export default function AboutPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
                   The Vision
                 </p>
-                <h2 className="font-serif text-display-md text-charcoal mb-6">
+                <h2 className="font-serif text-display-lg text-charcoal mb-6">
                   Beauty Should Be Personal, Not Generic
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
@@ -91,7 +91,7 @@ export default function AboutPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               What We Stand For
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               Our Mission & Values
             </h2>
           </FadeUp>
@@ -154,7 +154,7 @@ export default function AboutPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
                   The GoldieGrace Difference
                 </p>
-                <h2 className="font-serif text-display-md text-charcoal mb-8">
+                <h2 className="font-serif text-display-lg text-charcoal mb-8">
                   Why Choose Us
                 </h2>
                 <div className="space-y-6">

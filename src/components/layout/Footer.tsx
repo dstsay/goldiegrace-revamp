@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { Container } from '@/components/ui/Container'
 import { Divider } from '@/components/ui/Divider'
 import { footerNavItems } from '@/data/navigation'
@@ -12,7 +13,14 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <Link href="/" className="inline-block">
-              <span className="font-serif text-2xl text-charcoal">GoldieGrace</span>
+                  <Image
+                      src="/goldie-grace-symbol-icon.png"
+                      alt="Goldie Grace"
+                      width={300}
+                      height={120}
+                      className="h-14 md:h-20 w-auto"
+                      priority
+                    />
             </Link>
             <p className="mt-4 text-body-sm text-charcoal/70 max-w-sm">
               Elevating beauty through personalized, one-on-one video consultations with

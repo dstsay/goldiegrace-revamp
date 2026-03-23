@@ -213,7 +213,7 @@ export default function ContactPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Virtual Consultations
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               Available Worldwide
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">
@@ -223,15 +223,15 @@ export default function ContactPage() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4 sm:gap-8">
               <div className="text-center">
-                <p className="font-serif text-display-md text-gold">50+</p>
+                <p className="font-serif text-display-lg text-gold">50+</p>
                 <p className="text-body-sm text-charcoal/70">Countries Served</p>
               </div>
               <div className="text-center">
-                <p className="font-serif text-display-md text-gold">5000+</p>
+                <p className="font-serif text-display-lg text-gold">5000+</p>
                 <p className="text-body-sm text-charcoal/70">Happy Clients</p>
               </div>
               <div className="text-center">
-                <p className="font-serif text-display-md text-gold">4.9</p>
+                <p className="font-serif text-display-lg text-gold">4.9</p>
                 <p className="text-body-sm text-charcoal/70">Average Rating</p>
               </div>
             </div>

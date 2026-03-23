@@ -81,7 +81,7 @@ export default function ArtistsPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
                   The GoldieGrace Standard
                 </p>
-                <h2 className="font-serif text-display-md text-charcoal mb-6">
+                <h2 className="font-serif text-display-lg text-charcoal mb-6">
                   What Sets Our Artists Apart
                 </h2>
                 <div className="space-y-6">
@@ -140,7 +140,7 @@ export default function ArtistsPage() {
       <section className="py-20 sm:py-32 bg-charcoal relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <Image
-            src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=1920&h=600&fit=crop"
+            src="/gallery/goldie-grace-makeup-model-3N3A0285.jpg"
             alt=""
             fill
             className="object-cover"

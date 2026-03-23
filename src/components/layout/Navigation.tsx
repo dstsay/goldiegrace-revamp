@@ -27,8 +27,8 @@ export function Navigation() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-400',
         isScrolled || !isHome
-          ? 'bg-cream/95 backdrop-blur-sm'
-          : 'bg-cream/60 backdrop-blur-sm'
+          ? 'bg-cream/90 backdrop-blur-sm'
+          : 'bg-cream/95 backdrop-blur-sm'
       )}
     >
       <Container>
@@ -36,7 +36,7 @@ export function Navigation() {
         <div className="relative flex items-center justify-center h-20 md:h-28">
           <Link href="/" className="flex items-center">
             <Image
-              src="/goldie-grace-logo.png"
+              src="/goldie-grace-logo-with-icon.png"
               alt="Goldie Grace"
               width={320}
               height={120}

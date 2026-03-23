@@ -12,11 +12,11 @@ export default function ServicesPage() {
   return (
     <>
       {/* Page Header */}
-      <section className="pt-32 pb-16 bg-cream">
+      <section className="pt-32 sm:pt-44 pb-16 sm:pb-24 bg-cream">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
-              Luxury Experience
+             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
+             Luxury Experience
             </p>
             <h1 className="font-serif text-display-xl text-charcoal">
               How It Works
@@ -65,7 +65,7 @@ export default function ServicesPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Choose Your Experience
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               Service Packages
             </h2>
           </FadeUp>
@@ -86,7 +86,7 @@ export default function ServicesPage() {
                 </p>
 
                 <div className="my-6 py-6 border-y border-gold/10">
-                  <span className="font-serif text-display-md text-charcoal">
+                  <span className="font-serif text-display-lg text-charcoal">
                     ${service.price}
                   </span>
                 </div>
@@ -144,7 +144,7 @@ export default function ServicesPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
                   Your Session
                 </p>
-                <h2 className="font-serif text-display-md text-charcoal mb-6">
+                <h2 className="font-serif text-display-lg text-charcoal mb-6">
                   What to Expect
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
@@ -177,7 +177,7 @@ export default function ServicesPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Questions Answered
             </p>
-            <h2 className="font-serif text-display-md text-charcoal">
+            <h2 className="font-serif text-display-lg text-charcoal">
               Frequently Asked Questions
             </h2>
           </FadeUp>
