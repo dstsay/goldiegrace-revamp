@@ -120,7 +120,7 @@ export default function ServicesPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Choose Your Experience
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Service Packages
             </h2>
           </FadeUp>
@@ -199,7 +199,7 @@ export default function ServicesPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   Your Session
                 </p>
-                <h2 className="font-serif text-display-lg text-charcoal mb-6">
+                <h2 className="font-elegant text-display-lg text-charcoal mb-6">
                   What to Expect
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
@@ -232,7 +232,7 @@ export default function ServicesPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Questions Answered
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Frequently Asked Questions
             </h2>
           </FadeUp>
@@ -284,7 +284,7 @@ export default function ServicesPage() {
       <section className="py-20 lg:py-32 bg-champagne">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Still Have Questions?
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">

@@ -67,7 +67,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               How We Help
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               The GoldieGrace Experience
             </h2>
           </FadeUp>
@@ -137,7 +137,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Luxury Lifestyle
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               A Glimpse of Elegance
             </h2>
           </FadeUp>
@@ -235,7 +235,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Client Stories
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               What Our Clients Say
             </h2>
           </FadeUp>
@@ -290,7 +290,7 @@ export default function HomePage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Begin Your Journey
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Ready to Elevate Your Beauty Routine?
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">

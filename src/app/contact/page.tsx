@@ -16,7 +16,7 @@ export default function ContactPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Get in Touch
             </p>
-            <h1 className="font-serif text-display-xl text-charcoal">
+            <h1 className="font-elegant text-display-xl text-charcoal">
               Book Your Session
             </h1>
             <p className="mt-4 text-body-lg text-charcoal/70">
@@ -213,7 +213,7 @@ export default function ContactPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Virtual Consultations
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Available Worldwide
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">

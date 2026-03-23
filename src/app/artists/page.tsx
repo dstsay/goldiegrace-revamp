@@ -94,7 +94,7 @@ export default function ArtistsPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   The GoldieGrace Standard
                 </p>
-                <h2 className="font-serif text-display-lg text-charcoal mb-6">
+                <h2 className="font-elegant text-display-lg text-charcoal mb-6">
                   What Sets Our Artists Apart
                 </h2>
                 <div className="space-y-6">
@@ -164,7 +164,7 @@ export default function ArtistsPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-gold mb-4">
               Join Our Team
             </p>
-            <h2 className="font-serif text-display-lg text-white">
+            <h2 className="font-elegant text-display-lg text-white">
               Are You a Professional Makeup Artist?
             </h2>
             <p className="mt-4 text-body-lg text-white/70">
@@ -184,7 +184,7 @@ export default function ArtistsPage() {
       <section className="py-20 sm:py-32 bg-champagne">
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Ready to Meet Your Artist?
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">

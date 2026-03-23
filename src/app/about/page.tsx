@@ -16,7 +16,7 @@ export default function AboutPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               Our Story
             </p>
-            <h1 className="font-serif text-display-xl text-charcoal">
+            <h1 className="font-elegant text-display-xl text-charcoal">
               About GoldieGrace
             </h1>
             <p className="mt-4 text-body-lg text-charcoal/70">
@@ -48,7 +48,7 @@ export default function AboutPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   The Vision
                 </p>
-                <h2 className="font-serif text-display-lg text-charcoal mb-6">
+                <h2 className="font-elegant text-display-lg text-charcoal mb-6">
                   Beauty Should Be Personal, Not Generic
                 </h2>
                 <div className="space-y-4 text-body text-charcoal/70">
@@ -91,7 +91,7 @@ export default function AboutPage() {
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
               What We Stand For
             </p>
-            <h2 className="font-serif text-display-lg text-charcoal">
+            <h2 className="font-elegant text-display-lg text-charcoal">
               Our Mission & Values
             </h2>
           </FadeUp>
@@ -154,7 +154,7 @@ export default function AboutPage() {
                 <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
                   The GoldieGrace Difference
                 </p>
-                <h2 className="font-serif text-display-lg text-charcoal mb-8">
+                <h2 className="font-elegant text-display-lg text-charcoal mb-8">
                   Why Choose Us
                 </h2>
                 <div className="space-y-6">
@@ -257,7 +257,7 @@ export default function AboutPage() {
         </div>
         <Container className="relative z-10">
           <FadeUp className="text-center max-w-2xl mx-auto">
-            <h2 className="font-serif text-display-lg text-white">
+            <h2 className="font-elegant text-display-lg text-white">
               Ready to Begin Your Journey?
             </h2>
             <p className="mt-4 text-body-lg text-white/70">
