@@ -193,7 +193,7 @@ export default function ServicesPage() {
               <div className="relative">
                 <div className="aspect-[4/3] rounded-luxury overflow-hidden">
                   <Image
-                    src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&h=600&fit=crop"
+                    src="/gallery/goldie-grace-3N3A0191.jpg"
                     alt="Virtual makeup consultation"
                     fill
                     className="object-cover"

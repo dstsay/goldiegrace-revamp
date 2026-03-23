@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: '/favicon.svg',
+    icon: '/goldie-grace-logo-gold-icon.ico',
   },
 }
 
