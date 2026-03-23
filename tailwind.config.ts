@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // 82% — warm neutral backgrounds
+        // 80% — warm neutral backgrounds
         cream: {
           DEFAULT: '#f6f3ee',   // primary background
         },
@@ -22,13 +22,16 @@ const config: Config = {
         taupe: {
           DEFAULT: '#d8c7b3',   // borders, dividers
         },
+        dark_taupe: {
+          DEFAULT: '#a08e82',
+        },
         // 15% — dark text / strong backgrounds
         charcoal: {
           DEFAULT: '#2f2622',
           light: '#4a3d39',
           lighter: '#5e5057',
         },
-        // 3% — accent colors
+        // 5% — accent colors
         gold: {
           50: '#fdf8ef',
           100: '#f8edda',
@@ -48,9 +51,10 @@ const config: Config = {
         },
       },
       fontFamily: {
-        serif: ['var(--font-playfair)', 'Playfair Display', 'Georgia', 'serif'],
-        display: ['var(--font-cormorant)', 'Cormorant Garamond', 'Georgia', 'serif'],
-        sans: ['var(--font-montserrat)', 'Montserrat', 'Helvetica Neue', 'sans-serif'],
+        serif:    ['var(--font-playfair)', 'Playfair Display', 'Georgia', 'serif'],
+        display:  ['var(--font-cormorant)', 'Cormorant Garamond', 'Georgia', 'serif'],
+        sans:     ['var(--font-montserrat)', 'Montserrat', 'Helvetica Neue', 'sans-serif'],
+        elegant:  ['var(--font-elegant-season)', 'Georgia', 'serif'],
       },
       fontSize: {
         'display-2xl': ['4.5rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],

@@ -18,7 +18,7 @@ export default function HomePage() {
         {/* Parallax background image */}
         <ParallaxHero
           src="/goldie-grace-makeup-models-3N3A0264.jpg"
-          mobileSrc="/gallery/goldie-grace-3N3A0191.jpg"
+          mobileSrc="/gallery/goldie-grace-3N3A0234.jpg"
           alt="GoldieGrace — luxury beauty and lifestyle"
         />
 
@@ -33,7 +33,7 @@ export default function HomePage() {
             </p>
             <SplitHeading
               lines={['Refined', 'Beauty']}
-              className="font-display text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-light tracking-tight"
+              className="font-elegant text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-normal tracking-tight"
             />
             <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
               Personalized video consultations with professional makeup artists.

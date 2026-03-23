@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next'
+import localFont from 'next/font/local'
 import { Playfair_Display, Montserrat, Cormorant_Garamond } from 'next/font/google'
 import { Navigation } from '@/components/layout/Navigation'
 import { Footer } from '@/components/layout/Footer'
@@ -24,6 +25,15 @@ const cormorant = Cormorant_Garamond({
   display: 'swap',
   variable: '--font-cormorant',
   weight: ['300', '400', '500'],
+})
+
+const elegantSeason = localFont({
+  src: [
+    { path: '../../public/fonts/ElegantSeasonSerif.woff2' },
+    { path: '../../public/fonts/ElegantSeasonSerif.woff' },
+  ],
+  variable: '--font-elegant-season',
+  display: 'swap',
 })
 
 export const viewport: Viewport = {
@@ -71,7 +81,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${montserrat.variable} ${cormorant.variable}`}
+      className={`${playfair.variable} ${montserrat.variable} ${cormorant.variable} ${elegantSeason.variable}`}
     >
       <body className="min-h-screen flex flex-col">
         <ScrollProgressBar />

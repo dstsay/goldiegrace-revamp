@@ -54,17 +54,17 @@ export function SplitHeading({
   return (
     <Tag ref={ref} className={cn(className)} aria-label={lines.join(' ')}>
       {lines.map((line, lineIndex) => (
-        <span key={lineIndex} className="block">
+        <div key={lineIndex} className="block">
           {line.split(' ').map((word) => {
             const currentIndex = wordIndex++
             const delay = currentIndex * staggerMs
 
             return (
-              <span
+              <div
                 key={currentIndex}
                 className="inline-block overflow-hidden leading-[1.05]"
               >
-                <span
+                <div
                   className="inline-block"
                   style={
                     reducedMotion
@@ -80,13 +80,13 @@ export function SplitHeading({
                   aria-hidden="true"
                 >
                   {word}
-                </span>
+                </div>
                 {/* Non-breaking space between words (not after last word) */}
                 {'\u00A0'}
-              </span>
+              </div>
             )
           })}
-        </span>
+        </div>
       ))}
     </Tag>
   )
