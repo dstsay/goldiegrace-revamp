@@ -16,35 +16,32 @@ export default function HomePage() {
     <>
       {/* Hero Section — full-bleed */}
       <section className="relative min-h-screen overflow-hidden">
-        {/* Parallax background image */}
+
         <ParallaxHero
           src="/goldie-grace-makeup-models-3N3A0264.jpg"
           mobileSrc="/gallery/goldie-grace-3N3A0234.jpg"
           alt="Goldie Grace — luxury beauty and lifestyle"
         />
 
-        {/* Subtle dark overlay */}
         <div className="absolute inset-0 bg-charcoal/25" aria-hidden="true" />
 
-        {/* Content — centered */}
         <div className="relative z-10 flex flex-col justify-center items-center min-h-screen px-6 sm:px-10 lg:px-20 text-center">
           <div className="max-w-4xl">
-            <p className="font-sans text-xs uppercase tracking-[0.25em] text-white/60 mb-8">
-              Luxury Beauty Concierge
-            </p>
             <SplitHeading
-              lines={['Refined', 'Beauty']}
+              lines={['Meet Your', 'Beauty Mentor']}
               className="font-elegant text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-normal tracking-tight"
             />
-            <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
-              Personalized video consultations with professional makeup artists.
+            <p className="font-sans text-xs uppercase tracking-[0.25em] text-white/60 mb-8">
+              Personal. Refined. Designed for you
             </p>
+            <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
+            Let me show you something different. Instead of figuring it out alone, you're guided live, face to face by someone who actually sees you.</p>
             <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center">
               <Button href="/contact" variant="primary" size="lg">
-                Book a Session
+                Discover Your Match
               </Button>
               <Button href="/services" variant="ghost" size="lg">
-                Learn More
+                How It Works
               </Button>
             </div>
           </div>
@@ -61,12 +58,77 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Why It Works — A Better Way */}
+      <section className="py-20 lg:py-32 bg-champagne">
+        <Container>
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+            <FadeUp className="order-2 lg:order-1">
+              <div className="relative">
+                <div className="relative aspect-[4/5] rounded-luxury overflow-hidden">
+                  <Image
+                    src="/gallery/makeup-application.png"
+                    alt="Woman applying makeup confidently"
+                    fill
+                    sizes={IMAGE_SIZES.CONTENT_PRIMARY}
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-br from-champagne/10 to-transparent" />
+                </div>
+                <div className="absolute -bottom-5 -right-5 bg-white border border-taupe px-5 py-4 shadow-lg">
+                  <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-1">Designed for you</p>
+                  <p className="font-serif text-heading-lg text-charcoal">Personal · Refined</p>
+                </div>
+                <div className="absolute -top-4 -left-4 w-20 h-20 border border-gold/20" aria-hidden="true" />
+              </div>
+            </FadeUp>
+
+            <FadeUp delay={150} className="order-1 lg:order-2">
+              <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
+                Why It Works
+              </p>
+              <h2 className="font-elegant text-display-lg text-charcoal mb-3">
+                A Better Way
+              </h2>
+              <p className="text-body-lg text-charcoal/60 mb-8">
+                Because your routine should feel effortless
+              </p>
+              <div className="space-y-4 text-charcoal/70 leading-relaxed">
+                <p className="font-serif text-display-sm text-charcoal/90 italic">
+                  You don&rsquo;t need more products.<br />
+                  You don&rsquo;t need more tutorials.
+                </p>
+                <p className="font-sans text-heading-xl text-gold font-medium tracking-wide">
+                  You need the right guidance.
+                </p>
+                <p className="text-body">
+                  This platform connects you with a personal mentor who helps you refine your technique using what you already own.
+                </p>
+                <p className="text-body">
+                  It&rsquo;s simple, personal, and it changes everything.
+                </p>
+              </div>
+              <div className="my-8 h-px w-16 bg-gold/40" />
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <Button href="/contact" variant="primary" size="lg">
+                  See Your Possibilities
+                </Button>
+                <p className="font-sans text-caption uppercase tracking-widest text-dark_taupe">
+                  Thoughtful guidance, designed around you
+                </p>
+              </div>
+            </FadeUp>
+
+          </div>
+        </Container>
+      </section>
+
       {/* Services Overview */}
       <section className="py-20 lg:py-32 bg-stone">
         <Container>
           <FadeUp className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              How We Help
+              What You Get
             </p>
             <h2 className="font-elegant text-display-lg text-charcoal">
               The Goldie Grace Experience
@@ -125,9 +187,125 @@ export default function HomePage() {
 
           <FadeUp className="text-center mt-10 md:mt-12" delay={300}>
             <Button href="/services" variant="outline" size="lg">
-              Explore Services
+              Explore Your Experience
             </Button>
           </FadeUp>
+        </Container>
+      </section>
+
+      {/* How It Works — Here's The Flow */}
+      <section className="py-20 lg:py-32 bg-cream">
+        <Container>
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <FadeUp>
+              <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
+                Simple Steps
+              </p>
+              <h2 className="font-elegant text-display-lg text-charcoal mb-3">
+                Here&rsquo;s The Flow
+              </h2>
+              <p className="text-body-lg text-charcoal/60 mb-12">
+                Simple steps to something more refined
+              </p>
+              <ol className="space-y-8">
+                {[
+                  { n: '01', label: 'Share a little about you' },
+                  { n: '02', label: 'Get thoughtfully matched' },
+                  { n: '03', label: 'Connect face to face' },
+                ].map(({ n, label }) => (
+                  <li key={n} className="flex items-start gap-6 group">
+                    <span className="flex-shrink-0 w-10 h-10 flex items-center justify-center border border-gold/40 text-gold font-sans text-caption tracking-widest group-hover:bg-gold group-hover:text-white transition-colors duration-300">
+                      {n}
+                    </span>
+                    <span className="font-serif text-heading-xl text-charcoal pt-1.5">
+                      {label}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+
+              <p className="mt-10 text-body text-charcoal/60 italic border-l-2 border-gold/40 pl-4">
+                It&rsquo;s guidance that finally feels like it was made for you.
+              </p>
+
+              <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <Button href="/contact" variant="secondary" size="lg">
+                  Start Your Journey
+                </Button>
+                <p className="font-sans text-caption uppercase tracking-widest text-dark_taupe">
+                  Simple, seamless, personalized
+                </p>
+              </div>
+            </FadeUp>
+
+            <FadeUp delay={150}>
+              <div className="relative mx-auto max-w-[300px] lg:max-w-none">
+                {/* Phone shell */}
+                <div className="bg-charcoal rounded-[2rem] p-3.5 shadow-2xl">
+                  <div className="bg-stone rounded-[1.5rem] overflow-hidden">
+                    <div className="bg-champagne px-5 py-3 flex justify-between items-center">
+                      <span className="font-sans text-caption text-charcoal/50 tracking-widest uppercase">Goldie Grace</span>
+                      <div className="flex gap-1">
+                        <div className="w-1.5 h-1.5 rounded-full bg-gold/60" />
+                        <div className="w-1.5 h-1.5 rounded-full bg-gold/40" />
+                        <div className="w-1.5 h-1.5 rounded-full bg-gold/20" />
+                      </div>
+                    </div>
+
+                    <div className="px-5 py-6 space-y-5">
+                      <p className="font-sans text-caption uppercase tracking-widest text-burgundy text-center">Your Journey</p>
+
+                      <div className="relative">
+                        <div className="absolute left-4 top-8 bottom-8 w-px bg-taupe" aria-hidden="true" />
+                        <ul className="space-y-5 relative">
+                          {[
+                            { n: 1, title: 'Share about you', sub: 'Skin, goals & style', done: true },
+                            { n: 2, title: 'Get matched', sub: 'Curated for you', done: true },
+                            { n: 3, title: 'Connect live', sub: 'Face-to-face session', done: false },
+                          ].map(({ n, title, sub, done }) => (
+                            <li key={n} className="flex items-start gap-4">
+                              <div className={`flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-caption font-sans font-medium z-10 ${done ? 'bg-gold text-white' : 'bg-stone border-2 border-gold/40 text-gold'}`}>
+                                {done ? (
+                                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
+                                  </svg>
+                                ) : n}
+                              </div>
+                              <div className="pt-0.5">
+                                <p className="font-sans text-body-sm font-medium text-charcoal">{title}</p>
+                                <p className="font-sans text-caption text-charcoal/50">{sub}</p>
+                              </div>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div className="bg-gold text-white text-center py-2.5 rounded-luxury font-sans text-caption uppercase tracking-widest">
+                        Begin Now
+                      </div>
+                      <div className="relative h-28 rounded-luxury overflow-hidden">
+                        <Image
+                          src="/gallery/goldie-grace-makeup-model-3N3A0285.jpg"
+                          alt="Live beauty consultation session"
+                          fill
+                          sizes="280px"
+                          className="object-cover object-top"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-charcoal/50 to-transparent" />
+                        <p className="absolute bottom-3 left-3 font-sans text-caption text-white/80 uppercase tracking-widest">
+                          Live Session
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="absolute -right-4 -bottom-4 w-24 h-24 border border-gold/20 -z-10" aria-hidden="true" />
+                <div className="absolute -left-4 -top-4 w-16 h-16 border border-taupe/40 -z-10" aria-hidden="true" />
+              </div>
+            </FadeUp>
+
+          </div>
         </Container>
       </section>
 
@@ -136,14 +314,15 @@ export default function HomePage() {
         <Container>
           <FadeUp className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Luxury Lifestyle
+              Feel The Difference
             </p>
             <h2 className="font-elegant text-display-lg text-charcoal">
-              A Glimpse of Elegance
+              What This Feels Like
             </h2>
+            <p className="text-body-lg text-charcoal/60 mb-12">
+              Confident. Clear. Completely your own
+            </p>
           </FadeUp>
-
-          {/* Masonry Grid */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
             <FadeUp delay={0} className="space-y-3 md:space-y-4">
               <div className="relative aspect-[3/4] rounded-luxury overflow-hidden group">
@@ -227,6 +406,11 @@ export default function HomePage() {
             </FadeUp>
           </div>
         </Container>
+        <div className="m-5 text-center">
+        <Button href="/contact" variant="primary" size="lg">
+          Find Your Mentor
+        </Button>
+      </div>
       </section>
 
       {/* Testimonials Section */}
@@ -234,11 +418,14 @@ export default function HomePage() {
         <Container size="narrow">
           <FadeUp className="text-center mb-10 md:mb-12">
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Client Stories
+              Client Love
             </p>
             <h2 className="font-elegant text-display-lg text-charcoal">
-              What Our Clients Say
+              Loved By Clients
             </h2>
+            <p className="text-body-lg text-charcoal/60 mb-12">
+              Real experiences from women like you
+            </p>
           </FadeUp>
 
           <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
@@ -289,18 +476,17 @@ export default function HomePage() {
         <Container>
           <FadeUp className="text-center max-w-2xl mx-auto">
             <p className="font-sans text-caption uppercase tracking-widest text-burgundy mb-4">
-              Begin Your Journey
+              Get Started
             </p>
             <h2 className="font-elegant text-display-lg text-charcoal">
-              Ready to Elevate Your Beauty Routine?
+              Your personalized guidance starts here
             </h2>
             <p className="mt-4 text-body-lg text-charcoal/70">
-              Book your private consultation today and discover the art of effortless elegance
-              with guidance from our expert makeup artists.
+              In less than a minute, you’ll be matched with a mentor who can guide you step by step in real time. This is where your routine becomes refined, elevated, and truly yours.
             </p>
             <div className="mt-8">
               <Button href="/contact" variant="primary" size="lg">
-                Book Your Session
+                Take The Quiz
               </Button>
             </div>
           </FadeUp>
