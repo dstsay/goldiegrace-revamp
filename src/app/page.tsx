@@ -31,7 +31,7 @@ export default function HomePage() {
               lines={['Meet Your', 'Beauty Mentor']}
               className="font-elegant text-7xl sm:text-8xl lg:text-[108px] text-white leading-none font-normal tracking-tight"
             />
-            <p className="font-sans text-xs uppercase tracking-[0.25em] text-white/60 mb-8">
+            <p className="font-sans text-sm uppercase tracking-[0.25em] text-white/90 mb-8 font-medium">
               Personal. Refined. Designed for you
             </p>
             <p className="mt-8 text-body-lg text-white/70 max-w-md mx-auto leading-relaxed">
@@ -40,7 +40,7 @@ export default function HomePage() {
               <Button href="/contact" variant="primary" size="lg">
                 Discover Your Match
               </Button>
-              <Button href="/services" variant="ghost" size="lg">
+              <Button href="/services" variant="ghost" size="lg" className="[@media(hover:hover)]:hover:!text-white after:!bg-white text-white/80">
                 How It Works
               </Button>
             </div>
