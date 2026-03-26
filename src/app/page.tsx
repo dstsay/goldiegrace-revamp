@@ -38,10 +38,10 @@ export default function HomePage() {
             Let me show you something different. Instead of figuring it out alone, you're guided live, face to face by someone who actually sees you.</p>
             <div className="mt-10 flex flex-col sm:flex-row gap-6 justify-center">
               <Button href="/contact" variant="primary" size="lg">
-                Discover Your Match
+                Discover Your Mentor
               </Button>
-              <Button href="/services" variant="ghost" size="lg" className="[@media(hover:hover)]:hover:!text-white after:!bg-white text-white/80">
-                How It Works
+              <Button href="/artist" variant="ghost" size="lg" className="[@media(hover:hover)]:hover:!text-white after:!bg-white text-white/80">
+                Browse Our Artist
               </Button>
             </div>
           </div>
@@ -407,7 +407,7 @@ export default function HomePage() {
           </div>
         </Container>
         <div className="m-5 text-center">
-        <Button href="/contact" variant="primary" size="lg">
+        <Button href="/artist" variant="primary" size="lg">
           Find Your Mentor
         </Button>
       </div>
