@@ -9,51 +9,52 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // 80% — warm neutral backgrounds
         cream: {
-          50: '#FFFEF9',
-          100: '#FFFCF0',
-          200: '#FFF8E1',
-          300: '#FFF3D0',
-          400: '#FFEDBA',
-          500: '#FBF5EB',
-          DEFAULT: '#FBF5EB',
+          DEFAULT: '#f6f3ee',   // primary background
         },
-        gold: {
-          50: '#FFFEF5',
-          100: '#FEF9E7',
-          200: '#FCF0C8',
-          300: '#F9E4A0',
-          400: '#F5D478',
-          500: '#D4AF37',
-          600: '#B8941E',
-          700: '#9A7B1A',
-          800: '#7C6315',
-          900: '#5E4A10',
-          DEFAULT: '#D4AF37',
+        stone: {
+          DEFAULT: '#faf6f2',   // light surface (replaces white sections/cards)
         },
         champagne: {
-          DEFAULT: '#F7E7CE',
-          light: '#FCF3E8',
-          dark: '#E8D4B8',
+          DEFAULT: '#efe6db',   // secondary background, CTA sections
         },
-        ivory: {
-          DEFAULT: '#FFFFF0',
-          warm: '#FAF8F5',
+        taupe: {
+          DEFAULT: '#d8c7b3',   // borders, dividers
         },
+        dark_taupe: {
+          DEFAULT: '#a08e82',
+        },
+        // 15% — dark text / strong backgrounds
         charcoal: {
-          DEFAULT: '#1A1A1A',
-          light: '#2D2D2D',
-          lighter: '#404040',
+          DEFAULT: '#2f2622',
+          light: '#4a3d39',
+          lighter: '#5e5057',
         },
-        rose: {
-          blush: '#F5E1E3',
-          petal: '#FADADD',
+        // 5% — accent colors
+        gold: {
+          50: '#fdf8ef',
+          100: '#f8edda',
+          200: '#f0dbb5',
+          300: '#e7c890',
+          400: '#e0c07a',
+          500: '#d9b76d',
+          600: '#b89958',
+          700: '#967c46',
+          800: '#745f36',
+          900: '#534426',
+          DEFAULT: '#d9b76d',
+        },
+        burgundy: {
+          DEFAULT: '#6e2c2f',
+          light: '#8b3a3e',
         },
       },
       fontFamily: {
-        serif: ['var(--font-playfair)', 'Playfair Display', 'Georgia', 'serif'],
-        display: ['var(--font-cormorant)', 'Cormorant Garamond', 'Georgia', 'serif'],
-        sans: ['var(--font-montserrat)', 'Montserrat', 'Helvetica Neue', 'sans-serif'],
+        serif:    ['var(--font-playfair)', 'Playfair Display', 'Georgia', 'serif'],
+        display:  ['var(--font-cormorant)', 'Cormorant Garamond', 'Georgia', 'serif'],
+        sans:     ['var(--font-montserrat)', 'Montserrat', 'Helvetica Neue', 'sans-serif'],
+        elegant:  ['var(--font-elegant-season)', 'Georgia', 'serif'],
       },
       fontSize: {
         'display-2xl': ['4.5rem', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
@@ -74,8 +75,8 @@ const config: Config = {
       boxShadow: {
         'luxury': '0 4px 20px rgba(0, 0, 0, 0.08)',
         'luxury-hover': '0 8px 30px rgba(0, 0, 0, 0.12)',
-        'gold': '0 4px 20px rgba(212, 175, 55, 0.15)',
-        'gold-hover': '0 8px 30px rgba(212, 175, 55, 0.25)',
+        'gold': '0 4px 20px rgba(217, 183, 109, 0.15)',
+        'gold-hover': '0 8px 30px rgba(217, 183, 109, 0.25)',
       },
       animation: {
         'fade-in': 'fadeIn 0.6s ease-out',

@@ -16,20 +16,20 @@ export function Card({
   hover = true,
 }: CardProps) {
   const variants = {
-    elevated: 'bg-white shadow-luxury',
-    outlined: 'border border-gold/20 bg-white/50',
-    flat: 'bg-cream-100',
+    elevated: 'bg-stone',
+    outlined: 'border border-charcoal/10 bg-stone/50',
+    flat: 'bg-champagne',
   }
 
   const paddings = {
     none: '',
-    sm: 'p-4',
-    md: 'p-6',
-    lg: 'p-8',
+    sm: 'p-3 sm:p-4',
+    md: 'p-4 sm:p-6',
+    lg: 'p-6 sm:p-8',
   }
 
   const hoverStyles = hover
-    ? 'hover:shadow-luxury-hover hover:border-gold/30 transition-all duration-300'
+    ? 'transition-all duration-300 [@media(hover:hover)]:hover:border-charcoal/20'
     : ''
 
   return (
